@@ -1,0 +1,13 @@
+{
+  "version": "0.2",
+  "language": "en,en-GB",
+  "words": ["ahmnouira", "Nouira", "pubspec"],
+  "ignorePaths": [
+    "node_modules/**",
+    "dist/**",
+    "build/**",
+    "target/**",
+    ".git/**",
+    "vendor/**"
+  ]
+}
