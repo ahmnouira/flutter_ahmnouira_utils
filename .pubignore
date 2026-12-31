@@ -1,0 +1,9 @@
+# Retired package entry points; these files are ignored locally and are not part of the current API.
+lib/ahmnouira_pub.dart
+lib/src/core.dart
+
+# Keep generated Flutter and Dart artifacts out of the package archive.
+/build/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins-dependencies

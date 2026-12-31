@@ -1,12 +1,13 @@
-name: ahmnouira_pub
-description: "Flutter template for my packages"
-version: 0.0.1
-repository: https://github.com/ahmnouira/flutter_ahmnouira_pub
-homepage: https://github.com/ahmnouira/flutter_ahmnouira_pub
+name: ahmnouira_utils
+description: A collection of Flutter utilities for validation, normalization, logging, platform information, and JSON conversion.
+version: 0.1.0
+repository: https://github.com/ahmnouira/flutter_ahmnouira_utils
+homepage: https://github.com/ahmnouira/flutter_ahmnouira_utils
+issue_tracker: https://github.com/ahmnouira/flutter_ahmnouira_utils/issues
 
 environment:
   sdk: ^3.13.7
-  flutter: ">=1.17.0"
+  flutter: ">=3.10.0"
 
 dependencies:
   flutter:
@@ -16,3 +17,10 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+
+topics:
+  - flutter
+  - dart
+  - utilities
+  - validation
+  - normalization

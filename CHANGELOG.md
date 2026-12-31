@@ -1,3 +1,6 @@
-## 0.0.1
+## 0.1.0
 
-- TODO: Describe initial release.
+- Add a public barrel library exporting the supported utility APIs.
+- Add a runnable Flutter example app.
+- Document installation, API usage, and package-specific behavior.
+- Prepare package metadata for an initial pub.dev release.
